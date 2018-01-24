@@ -17,4 +17,6 @@ Starting off, the first thing in the check list is
 
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/GitHub%20Desktop.png)
 
+**2. Zenhub Plugin**
+
 
