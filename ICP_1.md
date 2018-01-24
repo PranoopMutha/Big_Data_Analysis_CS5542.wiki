@@ -16,7 +16,11 @@ Starting off, the first thing in the check list is
 **Screenshot of Github Desktop**
 
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/GitHub%20Desktop.png)
+<br>
 
 **2. Zenhub Plugin**
+<p>Zenhub addresses the pain points in tracking development work. It's simple, intutive, flexible, and integrated into a tool we already use daily.It helps in effective project management. It allows to have unified work flow for tasks, and each team member has a clarity at what position they are in the project and what needs to be done and when. We can add tasks, boards, epics, estimates, make reports, track progress of each of the member, observe how far we have achieved deadlines through the burndown charts, keeps track of issues every now and then </p>
 
-
+<b>
+**Screenshot of zenhub plugin**
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Zen%20Hub%20Plugin.png)
