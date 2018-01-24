@@ -30,7 +30,7 @@ Starting off, the first thing in the check list is
 **3. Screenshots of IDE's**
 
 **a. Android Studio**
-Android Studio is the official IDE for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specially for Android development. It is a replacement for the Eclipse Android Development Tools (ADT) as primary IDE for native Android application development. Features in Android studio are:
+<p>Android Studio is the official IDE for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specially for Android development. It is a replacement for the Eclipse Android Development Tools (ADT) as primary IDE for native Android application development. Features in Android studio are:</p>
 * Gradle-based build support
 * Android-specific refactoring and quick fixes
 * Lint tools to catch performance, usability, version compatibility and other problems
@@ -46,15 +46,15 @@ Android Studio is the official IDE for Google's Android operating system, built 
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Android%20Studio.png)
 <br>
 **b. IntelliJ**
-IntelliJ IDEA is a Java integrated development environment (IDE) for developing computer software. It is developed by JetBrains, and is available as an Apache 2 Licensed community edition, and in a proprietary commercial edition. Both can be used for commercial development. The IDE provides certain features like code completion by analyzing the context, code navigation which allows jumping to a class or declaration in the code directly, code refactoring and options to fix inconsistencies via suggestions. 
+<p>IntelliJ IDEA is a Java integrated development environment (IDE) for developing computer software. It is developed by JetBrains, and is available as an Apache 2 Licensed community edition, and in a proprietary commercial edition. Both can be used for commercial development. The IDE provides certain features like code completion by analyzing the context, code navigation which allows jumping to a class or declaration in the code directly, code refactoring and options to fix inconsistencies via suggestions. </p>
 <br>
 **Screenshot of IntelliJ**
 
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/IntelliJ.png)
 <br>
 **c. PyCharm**
-PyCharm is an Integrated Development Environment (IDE) used in computer programming, specifically for the Python language. It is developed by the Czech company JetBrains. It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems (VCSes), and supports web development with Django.
-Features are:
+<p>PyCharm is an Integrated Development Environment (IDE) used in computer programming, specifically for the Python language. It is developed by the Czech company JetBrains. It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems (VCSes), and supports web development with Django.
+Features are:</p>
 * Coding assistance and analysis, with code completion, syntax and error highlighting, linter integration, and quick fixes
 * Project and code navigation: specialized project views, file structure views and quick jumping between files, classes, methods and usages
 * Python refactoring: including rename, extract method, introduce variable, introduce constant, pull up, push down and others
@@ -72,6 +72,7 @@ PyCharm is cross-platform, with Windows, macOS and Linux versions.
 <br>
 
 **5. Spark**
+<p>Apache Spark is an open-source cluster-computing framework. Originally developed at the University of California, Berkeley's AMPLab, the Spark codebase was later donated to the Apache Software Foundation, which has maintained it since. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance.</p>
 <br>
 
 **Screenshot of spark shell command**
@@ -80,6 +81,7 @@ PyCharm is cross-platform, with Windows, macOS and Linux versions.
 <br>
 
 **6. Python**
+<p>Python is an interpreted high-level programming language for general-purpose programming. Created by Guido van Rossum and first released in 1991, Python has a design philosophy that emphasizes code readability, and a syntax that allows programmers to express concepts in fewer lines of code, notably using significant whitespace. It provides constructs that enable clear programming on both small and large scales. Python features a dynamic type system and automatic memory management. It supports multiple programming paradigms, including object-oriented, imperative, functional and procedural, and has a large and comprehensive standard library.</p>
 <br>
 
 **Screenshot of Python Version**
@@ -88,6 +90,7 @@ PyCharm is cross-platform, with Windows, macOS and Linux versions.
 <br>
 
 **7. TensorFlow**
+<p>TensorFlow is an open-source software library for dataflow programming across a range of tasks. It is a symbolic math library, and also used for machine learning applications such as neural networks. It is used for both research and production at Google. TensorFlow was developed by the Google Brain team for internal Google use. It was released under the Apache 2.0 open source license on November 9, 2015.</p>
 <br>
 
 **Screenshot of Tensor Flow**
