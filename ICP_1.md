@@ -45,4 +45,4 @@ Starting off, the first thing in the check list is
 <br>
 **Screenshot of PyCharm**
 
-![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/IntelliJ.png)
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Tensor%20Flow%20%26%20PyCharm.png)
