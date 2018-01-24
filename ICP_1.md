@@ -23,4 +23,5 @@ Starting off, the first thing in the check list is
 
 <b>
 **Screenshot of zenhub plugin**
+
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Zen%20Hub%20Plugin.png)
