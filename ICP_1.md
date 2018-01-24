@@ -71,6 +71,24 @@ PyCharm is cross-platform, with Windows, macOS and Linux versions.
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Tensor%20Flow%20%26%20PyCharm.png)
 <br>
 
+**4. SBT**
+<p>sbt (Simple Build Tool) is an open-source build tool for Scala and Java projects, similar to Java's Maven and Ant.
+
+Its main features are:<p>
+
+* Native support for compiling Scala code and integrating with many Scala test frameworks
+* Continuous compilation, testing, and deployment
+* Incremental testing and compilation (only changed sources are re-compiled, only affected tests are re-run etc.)
+* Build descriptions written in Scala using a DSL
+* Dependency management using Ivy (which supports Maven-format repositories)
+* Integration with the Scala interpreter for rapid iteration and debugging
+* Support for mixed Java/Scala projects
+<br>
+
+**Screenshot of SBT**
+
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/SBT.png)
+
 **5. Spark**
 <p>Apache Spark is an open-source cluster-computing framework. Originally developed at the University of California, Berkeley's AMPLab, the Spark codebase was later donated to the Apache Software Foundation, which has maintained it since. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance.</p>
 <br>
