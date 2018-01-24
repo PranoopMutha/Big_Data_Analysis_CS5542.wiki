@@ -61,6 +61,7 @@ Starting off, the first thing in the check list is
 
 **Screenshot of Python Version**
 
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Python.png)
 <br>
 
 **7. TensorFlow**
