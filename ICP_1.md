@@ -30,18 +30,41 @@ Starting off, the first thing in the check list is
 **3. Screenshots of IDE's**
 
 **a. Android Studio**
+Android Studio is the official IDE for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specially for Android development. It is a replacement for the Eclipse Android Development Tools (ADT) as primary IDE for native Android application development. Features in Android studio are:
+* Gradle-based build support
+* Android-specific refactoring and quick fixes
+* Lint tools to catch performance, usability, version compatibility and other problems
+* ProGuard integration and app-signing capabilities
+* Template-based wizards to create common Android designs and components
+* A rich layout editor that allows users to drag-and-drop UI components, option to preview layouts on multiple screen configurations
+* Support for building Android Wear apps
+* Built-in support for Google Cloud Platform, enabling integration with Firebase Cloud Messaging (Earlier 'Google Cloud Messaging') and Google App Engine
+* Android Virtual Device (Emulator) to run and debug apps in the Android studio.
 <br>
 **Screenshot of Android Studio**
 
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Android%20Studio.png)
 <br>
 **b. IntelliJ**
+IntelliJ IDEA is a Java integrated development environment (IDE) for developing computer software. It is developed by JetBrains, and is available as an Apache 2 Licensed community edition, and in a proprietary commercial edition. Both can be used for commercial development. The IDE provides certain features like code completion by analyzing the context, code navigation which allows jumping to a class or declaration in the code directly, code refactoring and options to fix inconsistencies via suggestions. 
 <br>
 **Screenshot of IntelliJ**
 
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/IntelliJ.png)
 <br>
 **c. PyCharm**
+PyCharm is an Integrated Development Environment (IDE) used in computer programming, specifically for the Python language. It is developed by the Czech company JetBrains. It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems (VCSes), and supports web development with Django.
+Features are:
+* Coding assistance and analysis, with code completion, syntax and error highlighting, linter integration, and quick fixes
+* Project and code navigation: specialized project views, file structure views and quick jumping between files, classes, methods and usages
+* Python refactoring: including rename, extract method, introduce variable, introduce constant, pull up, push down and others
+* Support for web frameworks: Django, web2py and Flask
+* Integrated Python debugger
+* Integrated unit testing, with line-by-line code coverage
+* Google App Engine Python development
+* Version control integration: unified user interface for Mercurial, Git, Subversion, Perforce and CVS with changelists and merge
+
+PyCharm is cross-platform, with Windows, macOS and Linux versions.
 <br>
 **Screenshot of PyCharm**
 
