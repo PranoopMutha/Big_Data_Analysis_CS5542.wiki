@@ -33,10 +33,12 @@ Starting off, the first thing in the check list is
 <br>
 **Screenshot of Android Studio**
 
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Android%20Studio.png)
 <br>
 **b. IntelliJ**
 <br>
 **Screenshot of IntelliJ**
+
 
 <br>
 **c. PyCharm**
