@@ -2,7 +2,7 @@ This ICP is mainly about knowing what softwares and tools are required throughou
 
 Starting off, the first thing in the check list is 
 
-**1. Screenshot of the GitHub Desktop:**
+**1.GitHub Desktop:**
 <p> GitHub is a web-based hosting service for version control using git. It is mostly used for computer code. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project. GitHub offers both plans for private and free repositories on the same account which are commonly used to host open-source software projects.As of April 2017, GitHub reports having almost 20 million users and 57 million repositories, making it the largest host of source code in the world. GitHub Desktop is a distributed revision control and source code management tool. </p>
 <br>
 
@@ -13,7 +13,8 @@ Starting off, the first thing in the check list is
 1. Once we clone to our desktop, it asks for a location in our local system to save the work. We select the desired location and clone to local system.
 1. So, now changes can be done in the local system, commit them and then push that to the global one. In this way, if multiple people are working on the same code. This helps a lot.
 
+**Screenshot of Github Desktop**
 
-
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/GitHub%20Desktop.png)
 
 
