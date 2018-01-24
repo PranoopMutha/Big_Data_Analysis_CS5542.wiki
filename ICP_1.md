@@ -11,8 +11,9 @@ Starting off, the first thing in the check list is
 1. While creating the repository, check the Include READ ME file and select either public or private depending on your choice to access the application.
 1. Once we create the repository, we can find the clone or download button. Click on that. It asks us option to either download or open in GitHub desktop. We click on download to download the source code. We click clone to desktop if we want to have a copy of it on our local system.
 1. Once we clone to our desktop, it asks for a location in our local system to save the work. We select the desired location and clone to local system.
-1. So, now changes can be done in the local system and push that to the global one. In this way, if multiple people are working on the same code. This helps a lot.
- 
+1. So, now changes can be done in the local system, commit them and then push that to the global one. In this way, if multiple people are working on the same code. This helps a lot.
+
+
 
 
 
