@@ -46,7 +46,7 @@ Starting off, the first thing in the check list is
 **Screenshot of PyCharm**
 
 ![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Tensor%20Flow%20%26%20PyCharm.png)
-
+<br>
 
 **5. Spark**
 <br>
@@ -69,3 +69,4 @@ Starting off, the first thing in the check list is
 
 **Screenshot of Tensor Flow**
 
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Tensor%20Flow%20%26%20PyCharm.png)
