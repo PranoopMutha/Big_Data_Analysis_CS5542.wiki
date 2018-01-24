@@ -1,3 +1,7 @@
+Sub-Team Members Class ID:
+<br>5-2 15 Naga Venkata Satya Pranoop Mutha
+<br>5-2 23 Geovanni West
+<br><br><hr>
 This ICP is mainly about knowing what softwares and tools are required throughout this course. The primary task is to download, install and make them work i.e. test with a sample code in order to have a smooth flow.
 
 Starting off, the first thing in the check list is 
