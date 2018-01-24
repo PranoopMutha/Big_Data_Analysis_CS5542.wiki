@@ -39,8 +39,10 @@ Starting off, the first thing in the check list is
 <br>
 **Screenshot of IntelliJ**
 
-
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/IntelliJ.png)
 <br>
 **c. PyCharm**
 <br>
 **Screenshot of PyCharm**
+
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/IntelliJ.png)
