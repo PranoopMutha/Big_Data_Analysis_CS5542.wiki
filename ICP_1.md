@@ -53,6 +53,7 @@ Starting off, the first thing in the check list is
 
 **Screenshot of spark shell command**
 
+![](https://github.com/PranoopMutha/Big_Data_Analysis_CS5542/blob/master/ICP/ICP%201/Documentation/Spark.JPG)
 <br>
 
 **6. Python**
